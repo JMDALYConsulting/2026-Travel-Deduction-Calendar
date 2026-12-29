@@ -23,7 +23,7 @@ No build step, no server, no accounts. Everything is plain HTML, CSS, and JavaSc
   - **Auto-fill away days between trips** marks each drive to the remote city and every following night until the next drive home.
   - **Undo**, and trip consistency warnings (for example, a drive home with no earlier drive out, or commute days outside an overnight trip).
 - **Summary and breakdowns**: away days, commute days, business miles, mileage deduction, meals deduction, combined deduction, plus tables by mileage-rate period and by M&IE period.
-- **Export and backup**: download or copy a CSV, restore from a CSV file or pasted CSV, and download or restore a JSON backup that includes the setup.
+- **Export and backup**: download or copy a CSV, restore from a CSV file or pasted CSV, and download or restore a JSON backup that includes the setup. A JSON backup can also be restored from the first step of the first-run setup wizard.
 - Light and dark mode (follows your system setting), and a layout with 3, 2, or 1 month columns depending on screen width.
 
 ## How the estimate works
@@ -74,3 +74,4 @@ Mileage rate sources: [IRS standard mileage rates](https://www.irs.gov/tax-profe
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
